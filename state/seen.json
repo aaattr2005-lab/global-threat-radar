@@ -1472,6 +1472,222 @@
       ],
       "timestamp": 1796499154.6175191,
       "title": "Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack - France 24"
+    },
+    {
+      "event_type": "Missile",
+      "location": "السعودية",
+      "confidence": "Confirmed",
+      "score": 85,
+      "tokens": [
+        "coalition",
+        "houthis",
+        "attack",
+        "farasan",
+        "port",
+        "ballistic",
+        "missile",
+        "arab",
+        "news",
+        "strike",
+        "saudi",
+        "arabia",
+        "mena"
+      ],
+      "timestamp": 1796519381.268588,
+      "title": "Coalition: Houthis attack Farasan port with ballistic missile - Arab News"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Confirmed",
+      "score": 85,
+      "tokens": [
+        "chief",
+        "condemns",
+        "drone",
+        "strike",
+        "humanitarian",
+        "site",
+        "sudan",
+        "jazeera",
+        "guesthouse",
+        "darfur",
+        "anadolu",
+        "ajans"
+      ],
+      "timestamp": 1796519381.642871,
+      "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera"
+    },
+    {
+      "event_type": "Missile interception",
+      "location": "الرياض",
+      "confidence": "Confirmed",
+      "score": 85,
+      "tokens": [
+        "four",
+        "injured",
+        "shrapnel",
+        "riyadh",
+        "intercepted",
+        "houthi",
+        "missile",
+        "hits",
+        "office",
+        "tower",
+        "guardian",
+        "jazeera"
+      ],
+      "timestamp": 1796519382.0143642,
+      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower - The Guardian"
+    },
+    {
+      "event_type": "Drone",
+      "location": "كييف",
+      "confidence": "Likely",
+      "score": 60,
+      "tokens": [
+        "german",
+        "minister",
+        "warns",
+        "putin",
+        "drone",
+        "strike",
+        "kyiv",
+        "embassy",
+        "euronews",
+        "com",
+        "video",
+        "footage",
+        "shows",
+        "damaged",
+        "russian"
+      ],
+      "timestamp": 1796519382.3525,
+      "title": "Video. Footage shows German embassy in Kyiv damaged by Russian drone strike - Euronews.com"
+    },
+    {
+      "event_type": "Missile",
+      "location": "الصين",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "exclusive",
+        "china",
+        "fired",
+        "satellite",
+        "weapon",
+        "missile",
+        "unprecedented",
+        "space",
+        "test",
+        "sources",
+        "reuters"
+      ],
+      "timestamp": 1796519382.7991562,
+      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters"
+    },
+    {
+      "event_type": "Drone",
+      "location": "كييف",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "russian",
+        "strike",
+        "kills",
+        "kyiv",
+        "ukraine",
+        "launches",
+        "massive",
+        "drone",
+        "attack",
+        "france"
+      ],
+      "timestamp": 1796519389.253855,
+      "title": "Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack - France 24"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "russian",
+        "drones",
+        "target",
+        "people",
+        "gathering",
+        "round",
+        "christmas",
+        "tree",
+        "zaporizhzhia",
+        "guardian"
+      ],
+      "timestamp": 1796519389.5782046,
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia - The Guardian"
+    },
+    {
+      "event_type": "Missile",
+      "location": "كييف",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "russian",
+        "missile",
+        "attack",
+        "kills",
+        "two",
+        "injures",
+        "least",
+        "kyiv",
+        "officials",
+        "reuters"
+      ],
+      "timestamp": 1796519389.9313762,
+      "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say - Reuters"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "ukrainian",
+        "ballerina",
+        "vows",
+        "dance",
+        "russian",
+        "drone",
+        "attack",
+        "reuters",
+        "kills",
+        "orchestra",
+        "member",
+        "opera",
+        "suspends",
+        "activity"
+      ],
+      "timestamp": 1796519390.2594213,
+      "title": "Ukrainian ballerina vows to dance on after Russian drone attack - Reuters"
+    },
+    {
+      "event_type": "Missile",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "inside",
+        "iranian",
+        "school",
+        "turned",
+        "memorial",
+        "deadly",
+        "missile",
+        "strike",
+        "cnn"
+      ],
+      "timestamp": 1796519390.6315358,
+      "title": "Inside the Iranian school turned into a memorial after deadly missile strike - CNN"
     }
   ]
 }
