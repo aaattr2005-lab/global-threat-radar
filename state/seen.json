@@ -690,6 +690,228 @@
       ],
       "timestamp": 1797046935.309167,
       "title": "Saudi Arabia intercepts drone, missile as Houthis report attack on Sanaa - Al Jazeera"
+    },
+    {
+      "event_type": "Drone interception",
+      "location": "الرياض",
+      "confidence": "Confirmed",
+      "score": 95,
+      "tokens": [
+        "saudi-led",
+        "coalition",
+        "intercepted",
+        "two",
+        "houthi",
+        "missiles",
+        "drones",
+        "fired",
+        "riyadh",
+        "region",
+        "intercepts",
+        "france",
+        "towards",
+        "spokesman",
+        "middle",
+        "east",
+        "eye",
+        "over",
+        "southern",
+        "anadolu",
+        "ajans",
+        "drone"
+      ],
+      "timestamp": 1797101840.860978,
+      "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - France 24"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 65,
+      "tokens": [
+        "video",
+        "colombia",
+        "president",
+        "targeted",
+        "drone",
+        "attack",
+        "york",
+        "times"
+      ],
+      "timestamp": 1797101841.2300868,
+      "title": "Video: Colombia’s President Says He Was Targeted in Drone Attack - The New York Times"
+    },
+    {
+      "event_type": "Drone",
+      "location": "الكويت",
+      "confidence": "Likely",
+      "score": 60,
+      "tokens": [
+        "lawmakers",
+        "grill",
+        "army",
+        "general",
+        "over",
+        "review",
+        "deadly",
+        "iranian",
+        "drone",
+        "strike",
+        "kuwait",
+        "abc",
+        "news",
+        "videos",
+        "senators",
+        "norad",
+        "nominee",
+        "defense",
+        "post",
+        "seattle",
+        "times",
+        "oakland",
+        "press",
+        "toronto",
+        "star"
+      ],
+      "timestamp": 1797101841.658869,
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "targeting",
+        "russian",
+        "drones",
+        "puts",
+        "ukrainians",
+        "greater",
+        "peril",
+        "experts",
+        "warn",
+        "reuters"
+      ],
+      "timestamp": 1797101842.0667927,
+      "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn - Reuters"
+    },
+    {
+      "event_type": "Drone",
+      "location": "عدن",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "yemen",
+        "army",
+        "houthis",
+        "attack",
+        "coast",
+        "guard",
+        "headquarters",
+        "aden",
+        "drones",
+        "arab",
+        "news"
+      ],
+      "timestamp": 1797101842.4231613,
+      "title": "Yemen’s army says Houthis attack Coast Guard headquarters in Aden with 3 drones - Arab News"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "twin",
+        "drone",
+        "attacks",
+        "colombia",
+        "signal",
+        "growing",
+        "targeting",
+        "cities",
+        "york",
+        "times"
+      ],
+      "timestamp": 1797101848.9403212,
+      "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities - The New York Times"
+    },
+    {
+      "event_type": "Drone",
+      "location": "عدن",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "four",
+        "killed",
+        "drone",
+        "attack",
+        "coastguard",
+        "yemen",
+        "aden",
+        "authorities",
+        "jazeera"
+      ],
+      "timestamp": 1797101849.338055,
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities - Al Jazeera"
+    },
+    {
+      "event_type": "Drone",
+      "location": "غير محدد",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "colombia",
+        "seek",
+        "closer",
+        "ties",
+        "drone",
+        "attack",
+        "leader",
+        "bloomberg"
+      ],
+      "timestamp": 1797101849.6909287,
+      "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader - Bloomberg"
+    },
+    {
+      "event_type": "Missile",
+      "location": "كييف",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "extremely",
+        "loud",
+        "ballistic",
+        "missile",
+        "attack",
+        "dnipro",
+        "kyiv",
+        "southern",
+        "bridge",
+        "damaged",
+        "france"
+      ],
+      "timestamp": 1797101850.0424368,
+      "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged - France 24"
+    },
+    {
+      "event_type": "Drone",
+      "location": "روسيا",
+      "confidence": "Likely",
+      "score": 55,
+      "tokens": [
+        "ukrainian",
+        "drones",
+        "strike",
+        "factory",
+        "russia",
+        "tver",
+        "region",
+        "reuters"
+      ],
+      "timestamp": 1797101850.37583,
+      "title": "Ukrainian drones strike factory in Russia's Tver region - Reuters"
     }
   ]
 }
